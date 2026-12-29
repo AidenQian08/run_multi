@@ -1,0 +1,9 @@
+# Local Claude Code run artifacts
+.run-multi/
+
+# Installer backups
+*.backup-*
+
+# OS/editor noise
+.DS_Store
+*.swp
